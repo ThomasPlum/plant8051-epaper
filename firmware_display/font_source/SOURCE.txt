@@ -1,0 +1,4 @@
+https://raw.githubusercontent.com/google/fonts/main/ofl/notosanstc/NotoSansTC%5Bwght%5D.ttf
+SHA256 864727d210d54f2537bbe23b3a839436c3992af72de9322af5270897246bd44f
+Optional 16 px fallback source. The default B font uses ChenYuluoyan for all text.
+License SIL OFL 1.1; see OFL.txt.

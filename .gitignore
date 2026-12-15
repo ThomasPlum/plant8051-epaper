@@ -1,0 +1,10 @@
+.tools/
+build/
+__pycache__/
+*.pyc
+*.log
+*.pbm
+firmware_display/build/
+firmware_display/build-compile-check/
+firmware_display/host-build/
+firmware_display/font_source/*.ttf

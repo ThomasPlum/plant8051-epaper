@@ -1,0 +1,6 @@
+profiles:
+  esp32_3_3_12:
+    fqbn: esp32:esp32:esp32:FlashSize=4M,PSRAM=disabled
+    platforms:
+      - platform: esp32:esp32 (3.3.12)
+        platform_index_url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
